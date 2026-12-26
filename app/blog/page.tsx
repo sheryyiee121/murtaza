@@ -32,6 +32,20 @@ export const metadata: Metadata = {
 
 const blogs = [
   {
+    id: 8,
+    title: 'Firestick IPTV Subscription UK: Price & Renewal Checklist',
+    date: 'December 26, 2026',
+    excerpt: 'Check total subscription cost, renewal terms, supported devices, and provider rights before choosing a Firestick plan.',
+    readTime: '6 min read'
+  },
+  {
+    id: 9,
+    title: 'IPTV Player vs Subscription on Firestick: UK Guide',
+    date: 'December 26, 2026',
+    excerpt: 'Understand what a Firestick IPTV player does, what a subscription provides, and how to check an app and service safely.',
+    readTime: '5 min read'
+  },
+  {
     id: 1,
     title: 'How to Stop Buffering on Firestick IPTV',
     date: 'October 1, 2026',
@@ -61,16 +75,16 @@ const blogs = [
   },
   {
     id: 5,
-    title: 'Can You Get Sky Glass on Firestick? UK Compatibility Guide',
+    title: 'Sky Glass IPTV on Firestick: Price Guide',
     date: 'October 30, 2026',
-    excerpt: 'Understand the difference between Sky Glass and Fire TV Stick, what works together, and how to check for official streaming apps in the UK.',
+    excerpt: 'Compare Sky Glass and Fire TV Stick, check app compatibility, and understand the difference between Sky pricing and IPTV subscription prices.',
     readTime: '5 min read'
   },
   {
     id: 6,
     title: 'Firestick Packages UK: How to Compare Your Options',
     date: 'October 30, 2026',
-    excerpt: 'A practical checklist for comparing Firestick packages, device compatibility, subscription terms, and licensed UK streaming services.',
+    excerpt: 'Compare UK Firestick TV packages by total price, renewal terms, supported devices, and provider content rights.',
     readTime: '6 min read'
   },
   {
