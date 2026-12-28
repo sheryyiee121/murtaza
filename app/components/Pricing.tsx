@@ -5,7 +5,7 @@ const plans = [
   {
     id: 'basic',
     name: 'Basic',
-    price: '£19',
+    price: '£10',
     duration: '1 Month Subscription',
     features: [
       'HD/4K playback, if supported by the stream and device',
@@ -17,7 +17,7 @@ const plans = [
   {
     id: 'standard',
     name: 'Standard',
-    price: '£49',
+    price: '£40',
     duration: '6 Months Subscription',
     highlighted: true,
     features: [
@@ -30,7 +30,7 @@ const plans = [
   {
     id: 'premium',
     name: 'Premium',
-    price: '£69',
+    price: '£49',
     duration: '1 Year Subscription',
     features: [
       'HD/4K playback, if supported by the stream and device',
@@ -43,7 +43,7 @@ const plans = [
   {
     id: 'ultimate',
     name: 'Ultimate',
-    price: '£89',
+    price: '£59',
     duration: '1 Year Subscription',
     features: [
       'HD/4K playback, if supported by the stream and device',

@@ -3,23 +3,19 @@ import Link from 'next/link';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Firestick IPTV UK Blog | Setup, Apps & Streaming Guides',
-  description: 'Read practical UK-focused guides to Fire TV Stick setup, streaming apps, service compatibility, and IPTV subscription checks.',
+  title: 'Firestick IPTV UK Blog: Packages, Apps & Setup Guides',
+  description: 'UK guides to Firestick IPTV subscriptions and packages, Sky Glass compatibility, official apps, device setup, and provider checks.',
   alternates: {
     canonical: '/blog'
   },
   keywords: [
-    'best iptv subscription in uk',
-    'iptv blog',
-    'firestick iptv subscription in uk',
-    'iptv news uk',
-    'iptv guides',
-    'buy iptv uk',
-    'premium iptv uk',
-    'iptv sky glass firestick',
+    'Firestick IPTV subscription UK',
     'firestick packages uk',
+    'Firestick subscription IPTV',
+    'IPTV on Firestick UK',
+    'Sky Glass Firestick',
     'sky glass iptv',
-    'iptv firestick'
+    'Firestick IPTV setup'
   ],
   openGraph: {
     title: 'Firestick IPTV Blog & UK Streaming Guides',
@@ -33,9 +29,9 @@ export const metadata: Metadata = {
 const blogs = [
   {
     id: 8,
-    title: 'Firestick IPTV Subscription UK: Price & Renewal Checklist',
+    title: 'Firestick IPTV Subscription UK: Packages, Prices & Renewal',
     date: 'December 26, 2026',
-    excerpt: 'Check total subscription cost, renewal terms, supported devices, and provider rights before choosing a Firestick plan.',
+    excerpt: 'Compare Firestick IPTV packages by full-term cost, supported devices, renewal and cancellation terms, and provider rights.',
     readTime: '6 min read'
   },
   {
@@ -75,23 +71,23 @@ const blogs = [
   },
   {
     id: 5,
-    title: 'Sky Glass IPTV on Firestick: Price Guide',
+    title: 'Sky Glass IPTV on Firestick: Compatibility & UK Price Guide',
     date: 'October 30, 2026',
-    excerpt: 'Compare Sky Glass and Fire TV Stick, check app compatibility, and understand the difference between Sky pricing and IPTV subscription prices.',
+    excerpt: 'Understand Sky Glass and Firestick compatibility, what “Sky Glass IPTV” means, and which price and service terms to verify.',
     readTime: '5 min read'
   },
   {
     id: 6,
-    title: 'Firestick Packages UK: How to Compare Your Options',
+    title: 'Firestick Packages UK: Apps, IPTV & Subscriptions Compared',
     date: 'October 30, 2026',
-    excerpt: 'Compare UK Firestick TV packages by total price, renewal terms, supported devices, and provider content rights.',
+    excerpt: 'Compare UK Firestick packages, IPTV subscriptions, app compatibility, full-term cost, renewals, and content rights.',
     readTime: '6 min read'
   },
   {
     id: 7,
-    title: 'IPTV on Firestick: A Safe, Legal UK Setup Guide',
+    title: 'IPTV on Firestick UK: Safe Setup & Subscription Guide',
     date: 'October 30, 2026',
-    excerpt: 'Learn what IPTV means, how to check whether a provider is authorised, and how to use official apps on a Fire TV Stick.',
+    excerpt: 'Learn how IPTV on Firestick works, how apps differ from subscriptions, and how to check compatibility and provider rights.',
     readTime: '5 min read'
   }
 ];
@@ -197,7 +193,12 @@ export default function BlogPage() {
       <div className="blog-container">
         <div className="blog-header">
           <h1 className="blog-title">Firestick IPTV Blog</h1>
-          <p className="blog-subtitle">Latest news, streaming tips, and technical guides.</p>
+          <p className="blog-subtitle">
+            Compare <Link href="/blog/8">Firestick IPTV subscriptions</Link> and{' '}
+            <Link href="/blog/6">Firestick packages</Link>, check{' '}
+            <Link href="/blog/5">Sky Glass and Firestick compatibility</Link>, or follow our{' '}
+            <Link href="/blog/7">safe IPTV on Firestick guide</Link>.
+          </p>
         </div>
 
         <div className="blog-grid">

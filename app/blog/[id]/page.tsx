@@ -84,11 +84,11 @@ const blogsData: Record<string, BlogPost> = {
     `
   },
   "5": {
-    title: 'Sky Glass IPTV on Firestick: Price Guide',
+    title: 'Sky Glass IPTV on Firestick: Compatibility & UK Price Guide',
     date: 'October 30, 2026',
     datePublished: '2026-10-30',
-    dateModified: '2026-12-26',
-    description: 'Searching for a Sky Glass IPTV or Firestick subscription price? Learn how Sky Glass and Fire TV Stick differ, what to check for UK compatibility, and where to verify current prices.',
+    dateModified: '2026-12-28',
+    description: 'Searching for Sky Glass IPTV, a Sky Glass subscription on Firestick, or Firestick IPTV pricing? Learn which products are separate and what to verify before paying.',
     keywords: [
       'iptv sky glass firestick',
       'sky glass subscription firestick',
@@ -97,6 +97,7 @@ const blogsData: Record<string, BlogPost> = {
       'firestick sky glass',
       'sky glass iptv',
       'sky glass firestick iptv',
+      'Firestick IPTV subscription',
       'Sky Glass on Firestick UK'
     ],
     content: `
@@ -113,22 +114,29 @@ const blogsData: Record<string, BlogPost> = {
       <p>This phrase can refer to different things: a Sky Glass TV and its Sky services, an app on a Fire TV Stick, or a separate third-party streaming subscription. They are not interchangeable. Ask the seller to identify the service, the content rights, supported devices, full renewal price, and cancellation terms in writing before paying.</p>
       <h2>What should you check before buying?</h2>
       <p>Confirm the app is published by the service provider, your Fire TV Stick model is supported, and the subscription terms cover your intended device. A third-party IPTV player is not itself a Sky subscription and does not provide Sky channels or authorisation.</p>
+      <ul>
+        <li>Check the official app listing and support information for your exact TV or Fire TV Stick model.</li>
+        <li>Ask who provides the service, which content it includes, and what rights the provider has.</li>
+        <li>Confirm the full price, renewal amount, device limit, cancellation process, and refund terms in writing.</li>
+      </ul>
       <h2>Is “Sky Glass IPTV for Firestick” an official package?</h2>
-      <p>The phrases “Sky Glass IPTV” and “Sky Glass Firestick subscription” are often used in searches, but they do not identify a Sky product by themselves. Verify the provider, content rights, device support, and cancellation terms independently before paying.</p>
+      <p>The phrases “IPTV Sky Glass,” “Sky Glass IPTV,” and “Sky Glass subscription Firestick” do not identify an official Sky product by themselves. Treat them as search descriptions, not proof of affiliation or compatibility. Compare general <a href="/blog/6">Firestick packages</a> separately, and check the <a href="/pricing">advertised plan terms</a> before contacting a provider.</p>
     `
   },
   "6": {
-    title: 'Firestick Packages UK: How to Compare Your Options',
+    title: 'Firestick Packages UK: Apps, IPTV & Subscriptions Compared',
     date: 'October 30, 2026',
     datePublished: '2026-10-30',
-    dateModified: '2026-12-26',
-    description: 'Compare Firestick packages in the UK by app availability, device support, transparent pricing, and subscription terms.',
+    dateModified: '2026-12-28',
+    description: 'Compare Firestick packages in the UK by app compatibility, IPTV subscription terms, full-term cost, renewals, and content rights.',
     keywords: [
       'firestick packages',
       'firestick packages uk',
       'fire stick packages',
       'Fire TV Stick subscription UK',
-      'streaming packages for Firestick UK'
+      'streaming packages for Firestick UK',
+      'Firestick IPTV subscription',
+      '8K Firestick'
     ],
     content: `
       <p><strong>Short answer:</strong> A Fire TV Stick is a device, not a TV package. In the UK, the right streaming package depends on the services you want, the apps supported by your exact device, and the total monthly cost.</p>
@@ -136,8 +144,10 @@ const blogsData: Record<string, BlogPost> = {
       <p>“Firestick package” and “Fire stick packages” can mean different things: a Fire TV Stick device, an official streaming-service subscription, or a bundle of subscriptions. Check which of these is actually being sold and whether the price includes the device, content access, or both. The advertised subscriptions on our <a href="/pricing">Firestick IPTV pricing page</a> are service plans; they do not include a Fire TV Stick device.</p>
       <h2>How to compare Firestick TV packages in the UK</h2>
       <p>Compare the full price for the entire term, any introductory offer, renewal price, cancellation process, number of simultaneous streams, and supported Fire TV Stick models. A low first payment may not be the total cost. Check the app in the official Amazon Appstore or use a verified app-publisher support page to confirm compatibility.</p>
+      <h2>Can Firestick packages stream in 8K?</h2>
+      <p>Do not assume an “8K Firestick” or an 8K-labelled package will deliver 8K video. The actual resolution depends on the exact streaming device, television, app, source video, network, and service plan. Check the manufacturers’ specifications and the provider’s terms for each part of your setup; a resolution claim does not verify a service’s content rights.</p>
       <h2>Does an IPTV subscription work on every Firestick?</h2>
-      <p>No. Compatibility can vary by Fire TV Stick generation, software version, region, and app. Before paying for a Firestick IPTV subscription, ask the provider to confirm support for your exact model and the official app you will use. A player app by itself does not include a subscription or channels; see our <a href="/setup#firestick">Firestick setup instructions</a> for safe installation checks.</p>
+      <p>No. Compatibility can vary by Fire TV Stick generation, software version, region, and app. Before paying for a Firestick IPTV subscription, ask the provider to confirm support for your exact model and the official app you will use. A player app by itself does not include a subscription or channels; see our <a href="/setup#firestick">Firestick setup instructions</a> for safe installation checks, and our <a href="/blog/8">subscription checklist</a> for renewal and cancellation questions.</p>
       <h2>Check content rights and provider details</h2>
       <p>Before paying for any live-TV or IPTV package, look for clear company contact details, written terms, a privacy policy, and information about the rights to the content. Be cautious of services promising every premium channel for an unusually low one-off fee or asking you to install unknown apps.</p>
       <h2>Are Sky Glass and Firestick packages the same?</h2>
@@ -145,19 +155,22 @@ const blogsData: Record<string, BlogPost> = {
     `
   },
   "7": {
-    title: 'IPTV on Firestick: A Safe, Legal UK Setup Guide',
+    title: 'IPTV on Firestick UK: Safe Setup & Subscription Guide',
     date: 'October 30, 2026',
     datePublished: '2026-10-30',
-    description: 'Learn what IPTV means, how to check provider authorisation, and how to use legitimate streaming apps on Firestick in the UK.',
+    dateModified: '2026-12-28',
+    description: 'Learn how IPTV on Firestick works in the UK, how apps differ from subscriptions, and how to check compatibility and provider rights.',
     keywords: [
       'iptv firestick',
       'IPTV on Firestick UK',
       'Firestick IPTV setup UK',
       'legal IPTV services UK',
-      'Fire TV Stick streaming apps'
+      'Fire TV Stick streaming apps',
+      'Firestick subscription IPTV'
     ],
     content: `
       <p><strong>IPTV means television delivered over an internet connection.</strong> The term describes a delivery method, not whether a particular service is licensed. In the UK, check that a provider is authorised to offer the programmes and channels it advertises.</p>
+      <p>For IPTV on Firestick, keep three things separate: the Fire TV Stick device, the player app, and the subscription or service. Each has its own compatibility, payment, and support terms.</p>
       <h2>1. Choose a legitimate service</h2>
       <p>Check the provider's identity, contact details, terms, privacy policy, supported devices, and content rights. A long channel list or low price is not proof that a service has permission to distribute its streams.</p>
       <h2>2. Check Fire TV Stick compatibility</h2>
@@ -165,17 +178,18 @@ const blogsData: Record<string, BlogPost> = {
       <h2>3. Install and sign in using official instructions</h2>
       <p>Install the service's verified app from the Appstore where available, then follow the provider's official sign-in steps. Avoid unknown download links, apps that imitate familiar brands, or instructions that ask you to disable device security protections.</p>
       <h2>4. Review the subscription before payment</h2>
-      <p>Read the price, renewal schedule, cancellation policy, and number of supported screens. Keep your order confirmation and contact the provider directly if the service or billing does not match what was advertised.</p>
+      <p>Read the total price for the full term, renewal schedule, cancellation policy, and number of supported screens. Keep your order confirmation and contact the provider directly if the service or billing does not match what was advertised. Use our <a href="/blog/8">Firestick IPTV subscription checklist</a> to compare these terms.</p>
       <h2>Is IPTV on Firestick legal in the UK?</h2>
       <p>IPTV technology itself is a way of delivering TV over the internet. Whether a service is lawful depends on the provider's rights to distribute its content and how you access it. Choose services with clear licensing and use the official apps supplied by those providers.</p>
+      <p>For a broader comparison of <a href="/blog/6">Firestick packages</a>, check which product is being sold, whether your device is supported, and whether the provider can explain its content rights.</p>
     `
   },
   "8": {
-    title: 'Firestick IPTV Subscription UK: Price & Renewal Checklist',
+    title: 'Firestick IPTV Subscription UK: Packages, Prices & Renewal',
     date: 'December 26, 2026',
     datePublished: '2026-12-26',
-    dateModified: '2026-12-26',
-    description: 'Compare Firestick IPTV subscriptions in the UK by full-term price, device support, renewal rules, cancellation, and content rights before signing up.',
+    dateModified: '2026-12-28',
+    description: 'Compare UK Firestick IPTV subscriptions and packages by total price, supported devices, renewal and cancellation terms, and provider rights.',
     keywords: [
       'IPTV Firestick UK',
       'Firestick IPTV subscription',
@@ -189,11 +203,14 @@ const blogsData: Record<string, BlogPost> = {
       <p>There is no standard package shared by every provider. A subscription may specify supported apps, the number of devices or simultaneous streams, content access, and a term length. Ask the provider to put those details in writing. A player app alone does not supply channels, a subscription, or permission to view content.</p>
       <h2>How to compare Firestick subscription prices</h2>
       <p>Compare the total cost for the full advertised term, not only the first payment. Check when a plan renews, the renewal amount, whether any extra fees apply, and how to cancel. A longer plan is not automatically better value if you have not verified the service, device compatibility, or refund terms.</p>
+      <p>When comparing <a href="/blog/6">Firestick packages</a>, check that you are comparing the same subscription length and device allowance. A Fire TV Stick, an app, and a content subscription are different products and may be charged separately.</p>
       <p>Our <a href="/pricing">Firestick IPTV plan page</a> lists the currently advertised prices and durations. Confirm availability and all payment terms with the provider before ordering; prices and offers can change.</p>
       <h2>Check device and app compatibility first</h2>
       <p>Confirm support for your exact Fire TV Stick generation and software version. Check the official Amazon Appstore listing and the app publisher's support page, then follow the <a href="/setup#firestick">Firestick setup guide</a>. Avoid unknown APK downloads or instructions to disable device security protections.</p>
       <h2>Verify the provider and content rights</h2>
       <p>Before buying any IPTV package, check the provider's identity, contact details, privacy policy, written terms, and information about its rights to distribute the programmes it advertises. A large channel list, low price, or a working player app is not proof that a service is authorised.</p>
+      <h2>Does a Sky Glass subscription work on Firestick?</h2>
+      <p>Sky Glass and Fire TV Stick are different products, and a search for “Sky Glass IPTV” does not confirm an official service or device support. Check the app publisher and your exact device before paying. Read our <a href="/blog/5">Sky Glass and Firestick compatibility guide</a> for the distinction.</p>
       <h2>Quick checklist before paying</h2>
       <ul>
         <li>Confirm the exact plan, total term price, renewal date, and cancellation process.</li>

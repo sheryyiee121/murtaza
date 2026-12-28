@@ -13,9 +13,9 @@ export const BLOG_POSTS = [
   { id: '2', lastModified: '2026-09-24' },
   { id: '3', lastModified: '2026-09-15' },
   { id: '4', lastModified: '2026-09-05' },
-  { id: '5', lastModified: '2026-12-26' },
-  { id: '6', lastModified: '2026-12-26' },
-  { id: '7', lastModified: '2026-10-30' },
-  { id: '8', lastModified: '2026-12-26' },
+  { id: '5', lastModified: '2026-12-28' },
+  { id: '6', lastModified: '2026-12-28' },
+  { id: '7', lastModified: '2026-12-28' },
+  { id: '8', lastModified: '2026-12-28' },
   { id: '9', lastModified: '2026-12-26' }
 ] as const;
